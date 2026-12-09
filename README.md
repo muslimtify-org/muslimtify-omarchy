@@ -3,7 +3,9 @@
 An Omarchy shell bar widget for [muslimtify](https://github.com/muslimtify-org/muslimtify). The bar shows the next prayer. Click it for today's prayer times and every muslimtify setting.
 
 > [!Important]
-> Needs [muslimtify](https://muslimtify.vercel.app) installed and on your PATH.
+> Needs [muslimtify](https://www.muslimtify.org) installed and on your PATH.
+
+**Documentation:** [muslimtify.org](https://www.muslimtify.org/docs/plugin/omarchy)
 
 https://github.com/user-attachments/assets/ca837af0-7132-4384-aba0-0535c539fbf0
 

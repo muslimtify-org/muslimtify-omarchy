@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "muslimtify-org.muslimtify",
   "name": "Muslimtify",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "rizukirr",
   "description": "A daily prayer notification and reminder",
   "kinds": [

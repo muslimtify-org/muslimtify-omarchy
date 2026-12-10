@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "../lib/Model.js" as Model
 
@@ -12,8 +13,8 @@ BorderSurface {
   property var next: null
   property string fontFamily: Style.font.family
 
-  readonly property color foreground: Color.popups.text
-  readonly property color accent: Color.accent
+  readonly property color foreground: Commons.Color.popups.text
+  readonly property color accent: Commons.Color.accent
 
   implicitHeight: content.implicitHeight + Style.spacing.lg * 2
   color: Style.normalFillFor(root.foreground, root.accent)

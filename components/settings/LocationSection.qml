@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "../../lib/Model.js" as Model
 
@@ -11,7 +12,7 @@ Column {
   property string fontFamily: Style.font.family
 
   readonly property var location: root.service.config.location
-  readonly property color foreground: Color.popups.text
+  readonly property color foreground: Commons.Color.popups.text
   readonly property color dim: Qt.darker(root.foreground, 1.4)
 
   spacing: Style.spacing.md

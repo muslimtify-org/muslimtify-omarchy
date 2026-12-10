@@ -1,6 +1,7 @@
 pragma ComponentBehavior: Bound
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "../lib/Model.js" as Model
 
@@ -13,8 +14,8 @@ Item {
 
   signal linkRequested(string url)
 
-  readonly property color foreground: Color.popups.text
-  readonly property color accent: Color.accent
+  readonly property color foreground: Commons.Color.popups.text
+  readonly property color accent: Commons.Color.accent
 
   implicitHeight: links.implicitHeight
 

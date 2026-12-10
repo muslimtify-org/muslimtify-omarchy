@@ -30,7 +30,7 @@ The tests also need `node`, `jq` and `qmllint`. The plugin does not use them at 
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+This plugin is licensed under the MIT License. See [LICENSE](LICENSE). The [muslimtify application](https://github.com/muslimtify-org/muslimtify) is licensed under GPLv3.
 
 ## Develop
 

@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "../lib/Model.js" as Model
 
@@ -21,8 +22,8 @@ BorderSurface {
   signal notifyToggled()
   signal adhanToggled()
 
-  readonly property color foreground: Color.popups.text
-  readonly property color accent: Color.accent
+  readonly property color foreground: Commons.Color.popups.text
+  readonly property color accent: Commons.Color.accent
   // Same dim as the header subtitle. The theme's muted token is unreadable on dark themes.
   readonly property color dim: Qt.darker(root.foreground, 1.4)
   readonly property bool isNext: root.status === "next"

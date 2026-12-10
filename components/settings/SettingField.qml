@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // A labelled text field that shows the saved value, validates on Enter or
@@ -20,7 +21,7 @@ Column {
 
   property string localError: ""
   readonly property string shownError: root.localError !== "" ? root.localError : root.error
-  readonly property color foreground: Color.popups.text
+  readonly property color foreground: Commons.Color.popups.text
 
   spacing: Style.spacing.labelGap
 
@@ -51,7 +52,7 @@ Column {
     id: input
     width: parent.width
     placeholderText: root.placeholder
-    foreground: root.shownError !== "" ? Color.urgent : root.foreground
+    foreground: root.shownError !== "" ? Commons.Color.urgent : root.foreground
     font.family: root.fontFamily
     onEditingFinished: root.submit()
   }

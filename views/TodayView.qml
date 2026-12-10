@@ -1,6 +1,7 @@
 pragma ComponentBehavior: Bound
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "../lib/Model.js" as Model
 import "../components"
@@ -15,7 +16,7 @@ Column {
   signal settingsRequested()
   signal linkRequested(string url)
 
-  readonly property color foreground: Color.popups.text
+  readonly property color foreground: Commons.Color.popups.text
   readonly property int nowMinutes: Model.minutesOfDay(root.service.now)
 
   spacing: Style.spacing.panelGap

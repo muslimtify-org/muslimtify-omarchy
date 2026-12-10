@@ -17,7 +17,7 @@
     "description": "A daily prayer notification and reminder",
     "category": "Time",
     "allowMultiple": false,
-    "defaultSection": "center",
+    "defaultSection": "centerEnd",
     "defaults": {
       "interval": 30,
       "soonMinutes": 15
